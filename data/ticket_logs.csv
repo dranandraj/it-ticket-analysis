@@ -1,0 +1,33 @@
+ticket_id,issue_type,priority,status,created_date,resolved_date,assigned_team,resolution_days
+T001,Login Issue,High,Resolved,2025-01-01,2025-01-02,IT Support,1 days
+T002,Printer Issue,Medium,Resolved,2025-01-01,2025-01-03,Infra,2 days
+T003,Application Error,High,Open,2025-01-02,,App Support,
+T004,Network Issue,Low,Resolved,2025-01-03,2025-01-05,Infra,2 days
+T005,Password Reset,Low,Resolved,2025-01-03,2025-01-03,IT Support,0 days
+T006,Login Issue,Medium,Resolved,2025-01-04,2025-01-05,IT Support,1 days
+T007,Application Error,High,Resolved,2025-01-04,2025-01-06,App Support,2 days
+T008,Email Issue,Medium,Resolved,2025-01-05,2025-01-06,IT Support,1 days
+T009,Network Issue,High,Open,2025-01-05,,Infra,
+T010,Printer Issue,Low,Resolved,2025-01-06,2025-01-08,Infra,2 days
+T011,Login Issue,High,Resolved,2025-01-06,2025-01-07,IT Support,1 days
+T012,Email Issue,Low,Resolved,2025-01-07,2025-01-07,IT Support,0 days
+T013,Application Error,Medium,Resolved,2025-01-07,2025-01-09,App Support,2 days
+T014,Network Issue,Medium,Resolved,2025-01-08,2025-01-10,Infra,2 days
+T015,Password Reset,Low,Resolved,2025-01-08,2025-01-08,IT Support,0 days
+T016,Login Issue,High,Open,2025-01-09,,IT Support,
+T017,Printer Issue,Medium,Resolved,2025-01-09,2025-01-11,Infra,2 days
+T018,Email Issue,High,Resolved,2025-01-10,2025-01-11,IT Support,1 days
+T019,Application Error,High,Resolved,2025-01-10,2025-01-13,App Support,3 days
+T020,Network Issue,Low,Resolved,2025-01-11,2025-01-12,Infra,1 days
+T021,Login Issue,Medium,Resolved,2025-01-11,2025-01-12,IT Support,1 days
+T022,Password Reset,Low,Resolved,2025-01-12,2025-01-12,IT Support,0 days
+T023,Email Issue,Medium,Open,2025-01-12,,IT Support,
+T024,Printer Issue,High,Resolved,2025-01-13,2025-01-15,Infra,2 days
+T025,Application Error,Medium,Resolved,2025-01-13,2025-01-16,App Support,3 days
+T026,Network Issue,High,Resolved,2025-01-14,2025-01-17,Infra,3 days
+T027,Login Issue,Low,Resolved,2025-01-14,2025-01-14,IT Support,0 days
+T028,Email Issue,Low,Resolved,2025-01-15,2025-01-15,IT Support,0 days
+T029,Printer Issue,Medium,Open,2025-01-15,,Infra,
+T030,Application Error,High,Resolved,2025-01-16,2025-01-18,App Support,2 days
+T031,Network Issue,Medium,Resolved,2025-01-16,2025-01-18,Infra,2 days
+T032,Password Reset,Low,Resolved,2025-01-17,2025-01-17,IT Support,0 days
